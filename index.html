@@ -1,933 +1,926 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2870
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Year, New You Reflection</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
 
-\f0\fs24 \cf0 <!DOCTYPE html>\
-<html lang="en">\
-<head>\
-<meta charset="UTF-8">\
-<meta name="viewport" content="width=device-width, initial-scale=1.0">\
-<title>New Year, New You Reflection</title>\
-<style>\
-  * \{ box-sizing: border-box; margin: 0; padding: 0; \}\
-\
-  :root \{\
-    --ink: #1a1a18;\
-    --ink-mid: #4a4a46;\
-    --ink-light: #8a8a84;\
-    --parchment: #f7f4ee;\
-    --parchment-dark: #ede9e0;\
-    --rule: #d4cfc4;\
-    --gold: #b8892a;\
-    --gold-light: #f5e9cc;\
-    --red: #c0392b;\
-    --serif: 'Georgia', 'Times New Roman', serif;\
-    --sans: system-ui, -apple-system, sans-serif;\
-  \}\
-\
-  body \{\
-    background: var(--parchment);\
-    color: var(--ink);\
-    font-family: var(--sans);\
-    font-size: 16px;\
-    line-height: 1.7;\
-    min-height: 100vh;\
-  \}\
-\
-  .app \{ max-width: 680px; margin: 0 auto; padding: 2rem 1.5rem 4rem; \}\
-\
-  .wordmark \{\
-    font-family: var(--serif);\
-    font-size: 13px;\
-    letter-spacing: 0.12em;\
-    text-transform: uppercase;\
-    color: var(--ink-light);\
-    margin-bottom: 2.5rem;\
-  \}\
-\
-  .screen \{ display: none; \}\
-  .screen.active \{ display: block; \}\
-\
-  h1 \{\
-    font-family: var(--serif);\
-    font-size: 28px;\
-    font-weight: normal;\
-    line-height: 1.3;\
-    margin-bottom: 0.5rem;\
-  \}\
-\
-  .subtitle \{\
-    font-size: 15px;\
-    color: var(--ink-mid);\
-    margin-bottom: 2rem;\
-    max-width: 520px;\
-  \}\
-\
-  .fine-print \{\
-    font-size: 12.5px;\
-    color: var(--ink-light);\
-    line-height: 1.6;\
-    margin-top: 1.5rem;\
-    max-width: 520px;\
-  \}\
-\
-  .divider \{ border: none; border-top: 1px solid var(--rule); margin: 2rem 0; \}\
-\
-  .section-label \{\
-    font-size: 11px;\
-    letter-spacing: 0.14em;\
-    text-transform: uppercase;\
-    color: var(--gold);\
-    font-weight: 600;\
-    margin-bottom: 1.25rem;\
-  \}\
-\
-  .week-badge \{\
-    display: inline-block;\
-    background: var(--gold-light);\
-    color: var(--gold);\
-    font-size: 11px;\
-    letter-spacing: 0.1em;\
-    text-transform: uppercase;\
-    padding: 0.3rem 0.75rem;\
-    border-radius: 2px;\
-    font-weight: 600;\
-    margin-bottom: 1.25rem;\
-  \}\
-\
-  .question-block \{ margin-bottom: 1.75rem; \}\
-\
-  .question-text \{\
-    font-family: var(--serif);\
-    font-size: 16px;\
-    color: var(--ink);\
-    margin-bottom: 0.75rem;\
-    font-style: italic;\
-    display: block;\
-  \}\
-\
-  .opt-tag \{\
-    font-family: var(--sans);\
-    font-style: normal;\
-    font-size: 12px;\
-    color: var(--ink-light);\
-  \}\
-\
-  .note \{ font-size: 13.5px; color: var(--ink-mid); margin-bottom: 1rem; \}\
-\
-  textarea, input[type="text"], input[type="email"], .full-select \{\
-    width: 100%;\
-    background: white;\
-    border: 1px solid var(--rule);\
-    border-radius: 4px;\
-    padding: 0.75rem 1rem;\
-    font-family: var(--sans);\
-    font-size: 15px;\
-    color: var(--ink);\
-    transition: border-color 0.15s;\
-  \}\
-\
-  textarea \{ resize: vertical; min-height: 80px; \}\
-\
-  textarea:focus, input:focus, select:focus \{ outline: none; border-color: var(--gold); \}\
-\
-  .bad \{ border-color: var(--red) !important; \}\
-  .bad-group .question-text \{ color: var(--red); \}\
-  .bad-group .radio-group \{ outline: 1px solid var(--red); outline-offset: 4px; border-radius: 4px; \}\
-\
-  .rating-group \{ display: flex; flex-direction: column; gap: 0.75rem; \}\
-\
-  .rating-row \{\
-    display: flex;\
-    align-items: center;\
-    gap: 1rem;\
-    background: white;\
-    border: 1px solid var(--rule);\
-    border-radius: 4px;\
-    padding: 0.75rem 1rem;\
-  \}\
-\
-  .rating-label \{ flex: 1; font-size: 14px; line-height: 1.4; \}\
-\
-  .rating-select \{\
-    appearance: none;\
-    -webkit-appearance: none;\
-    background: var(--parchment);\
-    border: 1px solid var(--rule);\
-    border-radius: 4px;\
-    padding: 0.4rem 0.6rem;\
-    font-size: 14px;\
-    color: var(--ink);\
-    font-family: var(--sans);\
-    cursor: pointer;\
-    min-width: 56px;\
-    text-align: center;\
-  \}\
-\
-  .radio-group \{ display: flex; flex-direction: column; gap: 0.5rem; \}\
-\
-  .radio-opt \{\
-    display: flex;\
-    align-items: center;\
-    gap: 0.75rem;\
-    background: white;\
-    border: 1px solid var(--rule);\
-    border-radius: 4px;\
-    padding: 0.7rem 1rem;\
-    font-size: 14.5px;\
-    cursor: pointer;\
-  \}\
-\
-  .radio-opt:hover \{ border-color: var(--gold); \}\
-  .radio-opt input \{ accent-color: var(--gold); width: 16px; height: 16px; flex: none; \}\
-\
-  .completion-rows \{ display: flex; flex-direction: column; gap: 0.75rem; \}\
-  .completion-row \{ display: flex; align-items: center; gap: 0.5rem; \}\
-  .completion-prefix \{\
-    font-family: var(--serif);\
-    font-size: 14px;\
-    color: var(--ink-mid);\
-    white-space: nowrap;\
-    font-style: italic;\
-  \}\
-  .completion-row input[type="text"] \{ flex: 1; min-width: 0; padding: 0.55rem 0.75rem; font-size: 14px; \}\
-\
-  .btn \{\
-    display: inline-block;\
-    background: var(--ink);\
-    color: white;\
-    font-family: var(--sans);\
-    font-size: 15px;\
-    padding: 0.875rem 2rem;\
-    border: none;\
-    border-radius: 4px;\
-    cursor: pointer;\
-    transition: background 0.15s;\
-  \}\
-  .btn:hover \{ background: #333330; \}\
-\
-  .btn-ghost \{\
-    background: transparent;\
-    color: var(--ink-mid);\
-    border: 1px solid var(--rule);\
-    padding: 0.65rem 1.25rem;\
-    font-size: 14px;\
-  \}\
-  .btn-ghost:hover \{ background: var(--parchment-dark); \}\
-\
-  .btn-row \{ display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem; \}\
-\
-  .error-msg \{ color: var(--red); font-size: 13.5px; margin: 0 0 1rem; display: none; \}\
-\
-  .success-check \{\
-    width: 48px; height: 48px;\
-    background: #e8f5e9;\
-    border-radius: 50%;\
-    display: flex; align-items: center; justify-content: center;\
-    margin-bottom: 1.25rem;\
-    font-size: 22px;\
-  \}\
-\
-  .save-block \{\
-    margin-top: 2rem;\
-    padding: 1.25rem;\
-    background: white;\
-    border: 1px solid var(--rule);\
-    border-radius: 6px;\
-  \}\
-  .save-block p \{ font-size: 14px; color: var(--ink-mid); margin-bottom: 0.75rem; \}\
-  .save-block textarea \{ font-size: 12.5px; min-height: 120px; font-family: ui-monospace, Menlo, monospace; \}\
-\
-  /* REVEAL */\
-  .reveal-intro \{\
-    background: var(--ink);\
-    color: white;\
-    padding: 2rem;\
-    border-radius: 6px;\
-    margin-bottom: 2.5rem;\
-    text-align: center;\
-  \}\
-  .reveal-intro p \{ font-family: var(--serif); font-size: 18px; font-style: italic; line-height: 1.6; \}\
-\
-  .compare-section \{ margin-bottom: 2.5rem; \}\
-  .compare-section-title \{\
-    font-family: var(--serif);\
-    font-size: 19px;\
-    margin-bottom: 1.25rem;\
-    padding-bottom: 0.75rem;\
-    border-bottom: 1px solid var(--rule);\
-  \}\
-  .compare-pair \{ margin-bottom: 1.5rem; \}\
-  .compare-question \{ font-size: 13px; color: var(--ink-light); margin-bottom: 0.6rem; font-style: italic; \}\
-  .compare-cols \{\
-    display: grid;\
-    grid-template-columns: 1fr 1fr;\
-    gap: 1px;\
-    background: var(--rule);\
-    border: 1px solid var(--rule);\
-    border-radius: 4px;\
-    overflow: hidden;\
-  \}\
-  .compare-col \{ background: white; padding: 1rem; min-width: 0; \}\
-  .compare-col-label \{ font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; font-weight: 600; \}\
-  .compare-col-label.before \{ color: var(--ink-light); \}\
-  .compare-col-label.after \{ color: var(--gold); \}\
-  .compare-col-text \{ font-size: 14px; line-height: 1.6; white-space: pre-line; overflow-wrap: anywhere; \}\
-\
-  .card-one \{\
-    background: white;\
-    border: 1px solid var(--rule);\
-    border-radius: 4px;\
-    padding: 1rem;\
-    margin-bottom: 1rem;\
-  \}\
-  .card-one .compare-col-text \{ margin-top: 0.25rem; \}\
-\
-  .rating-box \{ background: white; border: 1px solid var(--rule); border-radius: 4px; padding: 0.5rem 1rem; \}\
-  .rcr \{\
-    display: flex; align-items: center; gap: 0.75rem;\
-    padding: 0.625rem 0;\
-    border-bottom: 1px solid var(--parchment-dark);\
-    flex-wrap: wrap;\
-  \}\
-  .rcr:last-child \{ border-bottom: none; \}\
-  .rcr-label \{ flex: 1 1 180px; font-size: 14px; \}\
-  .pill \{\
-    display: inline-flex; align-items: center; justify-content: center;\
-    min-width: 32px; height: 32px; padding: 0 0.6rem;\
-    border-radius: 16px; font-size: 13px; font-weight: 600; text-align: center;\
-  \}\
-  .pill.before \{ background: var(--parchment-dark); color: var(--ink-mid); \}\
-  .pill.after \{ background: var(--gold-light); color: var(--gold); \}\
-  .arrow \{ font-size: 14px; color: var(--ink-light); \}\
-  .delta-positive \{ color: #2e7d32; font-size: 12px; font-weight: 600; min-width: 24px; \}\
-  .delta-negative \{ color: var(--red); font-size: 12px; font-weight: 600; min-width: 24px; \}\
-  .delta-neutral \{ color: var(--ink-light); font-size: 12px; min-width: 24px; \}\
-  .summary-line \{ font-size: 14px; color: var(--ink-mid); margin: -0.5rem 0 1rem; \}\
-\
-  @media (max-width: 500px) \{\
-    .compare-cols \{ grid-template-columns: 1fr; \}\
-    .completion-prefix \{ display: none; \}\
-    h1 \{ font-size: 22px; \}\
-    .app \{ padding: 1.5rem 1rem 3rem; \}\
-  \}\
-\
-  @media print \{\
-    body \{ background: white; \}\
-    .btn, .btn-row, .save-block \{ display: none !important; \}\
-  \}\
-</style>\
-</head>\
-<body>\
-<div class="app">\
-  <div class="wordmark">Daily Stoic \'b7 New Year, New You Challenge</div>\
-\
-  <!-- EMAIL -->\
-  <div class="screen active" id="screen-email">\
-    <h1>Your New Year, New You reflection</h1>\
-    <p class="subtitle">Two short check-ins, 21 days apart, each under five minutes. Enter your email to begin, or to pick up where you left off.</p>\
-    <div class="question-block">\
-      <label class="question-text" for="email-input">Email address</label>\
-      <input type="email" id="email-input" placeholder="you@example.com" autocomplete="email">\
-      <div class="error-msg" id="email-error" style="margin-top:0.5rem;">Please enter a valid email address.</div>\
-    </div>\
-    <button class="btn" onclick="handleEmail()">Continue \uc0\u8594 </button>\
-    <p class="fine-print">Your answers are saved in this browser so you can compare them on Day 21, so please use the same browser and device both times. Daily Stoic also receives a copy of your responses, including your email, to understand how the challenge is working and how to improve it.</p>\
-  </div>\
-\
-  <!-- FORM (intake or follow-up, rendered by script) -->\
-  <div class="screen" id="screen-form"></div>\
-\
-  <!-- SAVED (after intake, or returning before the follow-up opens) -->\
-  <div class="screen" id="screen-saved">\
-    <div class="success-check">\uc0\u10003 </div>\
-    <h1 id="saved-title">Your beginning is saved.</h1>\
-    <p class="subtitle">The follow-up opens on <strong id="open-date">Day 21</strong>. Come back to this same page then and enter the same email. You'll answer the same questions fresh, and then see both sets of answers side by side.</p>\
-    <div class="save-block" id="save-saved"></div>\
-  </div>\
-\
-  <!-- FOLLOW-UP WELCOME (open, intake found) -->\
-  <div class="screen" id="screen-after-welcome">\
-    <div class="week-badge">After \'b7 Day 21</div>\
-    <h1>Welcome back.</h1>\
-    <p class="subtitle">Your intake answers are saved. Answer the follow-up first, without looking back. Then we'll show the two side by side.</p>\
-    <button class="btn" onclick="showForm('followup')">Begin the follow-up \uc0\u8594 </button>\
-  </div>\
-\
-  <!-- FOLLOW-UP, NO INTAKE FOUND -->\
-  <div class="screen" id="screen-after-nointake">\
-    <div class="week-badge">Restore</div>\
-    <h1>Restore your saved answers</h1>\
-    <p class="subtitle">If you already did the intake on another phone or computer, open this page there with the same email. If you saved a copy of your answers, you can restore it below.</p>\
-    <div class="question-block">\
-      <div class="question-text">Paste your saved copy here, or choose the file</div>\
-      <textarea id="restore-text" rows="4" placeholder="Paste the whole saved copy, including the lines that start with ---BEGIN"></textarea>\
-      <div class="error-msg" id="restore-msg" style="margin-top:0.5rem;"></div>\
-      <div class="btn-row">\
-        <button class="btn" onclick="restoreFromBox()">Restore my answers \uc0\u8594 </button>\
-        <label class="btn btn-ghost" style="cursor:pointer;">Choose a file<input type="file" id="restore-file" accept=".txt,text/plain" style="display:none;"></label>\
-      </div>\
-    </div>\
-    <hr class="divider" id="nointake-divider">\
-    <p class="subtitle" id="nointake-alt">Finished the intake more than 21 days ago but have no saved copy? You can still answer the follow-up. We'll receive your answers, but there won't be a side-by-side.</p>\
-    <button class="btn btn-ghost" id="nointake-continue" onclick="showForm('followup')">Answer the follow-up anyway</button>\
-  </div>\
-\
-  <!-- FOLLOW-UP DONE, NO COMPARISON -->\
-  <div class="screen" id="screen-after-done">\
-    <div class="success-check">\uc0\u10003 </div>\
-    <h1>Thank you. Your follow-up is saved.</h1>\
-    <p class="subtitle">We couldn't find your intake answers in this browser, so there's no side-by-side to show. If you completed the intake on another device, or saved a copy, you can still restore it.</p>\
-    <button class="btn btn-ghost" onclick="showScreen('screen-after-nointake')">Restore a saved copy</button>\
-    <div class="save-block" id="save-done"></div>\
-  </div>\
-\
-  <!-- REVEAL -->\
-  <div class="screen" id="screen-reveal">\
-    <div class="reveal-intro"><p>The twenty-one days end here.<br>Your practice doesn't.</p></div>\
-    <div id="rev-body"></div>\
-    <div class="btn-row"><button class="btn" onclick="window.print()">Print this reflection</button></div>\
-    <div class="save-block" id="save-reveal"></div>\
-  </div>\
-</div>\
-\
-<script>\
-const CONFIG = \{\
-  // Paste the Web app URL from your NEW Apps Script deployment here:\
-  sheetUrl: 'https://script.google.com/macros/s/AKfycbx_lzowt9BZy6A8S3tWVrXDv98uLN9Cif7iNaeHsINUYXQF_EoPNZNXfmSR8PgMgJxz/exec',\
-  // The follow-up opens waitDays after the intake, but never before earliestOpen.\
-  // So everyone who does the intake through Dec 31 gets Jan 21, 2027; later intakes get +21 days.\
-  // (midnight, viewer's local time)\
-  waitDays: 21,\
-  earliestOpen: new Date(2027, 0, 21, 0, 0, 0),\
-  storagePrefix: 'nyny27_',\
-  dataTag: 'nyny2027'\
-\};\
-\
-const RATING_TEXT = [\
-  'I choose the harder path on purpose when it matters.',\
-  'I let go of grudges, regrets, and worries instead of carrying them.',\
-  'I have habits that stick, even after the motivation fades.',\
-  'I reach out to the people in my life and give them real attention.',\
-  'I keep perspective when things feel threatening or go wrong.',\
-  'I have a clear sense of what I am capable of.'\
-];\
-const RATING_SHORT = [\
-  'Choose the harder path',\
-  'Let go of what weighs on me',\
-  'Habits that stick',\
-  'Real attention for people',\
-  'Keep perspective',\
-  'Know what I am capable of'\
-];\
-\
-const READING_Q = 'In the past 7 days, on how many days did you read something worthwhile for 10 minutes or more?';\
-const PHONE_Q = 'How soon after waking do you usually first check your phone?';\
-const PHONE_OPTS = ['Before I get out of bed', 'Within 10 minutes', 'Within an hour', 'After an hour or more'];\
-const ANGER_Q = 'When something angers or worries you, what do you usually do first?';\
-const ANGER_OPTS = ['React right away', 'Stew on it', 'Distract myself', 'Pause and decide how to respond'];\
-\
-const DAYS = [\
-  'Write Down Everything You\\'re Angry About. Burn The List',\
-  'Visit A Cemetery',\
-  'Call Someone You\\'ve Lost Touch With',\
-  'Pick A Stoic Word To Live By This Year',\
-  'Create A Morning Reading Routine',\
-  'Conduct A Strengths & Weakness Audit',\
-  'Reduce The Number Of Choices You Make In A Day',\
-  'Replace One Junk Food In Your Information Diet',\
-  'Give Your Phone A Home',\
-  'Notice 10 Details About A Familiar Object',\
-  'Post Your Values Somewhere You Can See Them',\
-  'Develop A Protocol For Something You Handle Poorly',\
-  'Put Today\\'s Fears In Historical Perspective',\
-  'Do One Thing You\\'re Afraid Of',\
-  'Eliminate One Recurring Expense',\
-  'Pick One Ambitious Work To Read This Year',\
-  'Do Something So Generous It Hurts',\
-  'Set Up A Recurring Donation',\
-  'Free Yourself From Comparison And Competition',\
-  'Inventory The Problems You No Longer Have',\
-  'Commit To A Year-Defining Experience'\
-].map((t, i) => 'Day ' + (i + 1) + ': ' + t);\
-\
-const FORM = \{\
-  intake: [\
-    \{ t: 'section', label: 'Who you want to become' \},\
-    \{ t: 'triple', keys: ['become1', 'become2', 'become3'], req: 1,\
-      label: 'Who do you want to be by Day 21? Not what you want to do, but who you want to be. Finish this sentence three different ways: I want to become someone who\'85', stem: 'I want to become someone who\'85' \},\
-    \{ t: 'section', label: 'Where you stand today' \},\
-    \{ t: 'ratings', req: 1, label: 'Rate each from 1 (not at all true of me) to 10 (completely true of me).' \},\
-    \{ t: 'section', label: 'Everyday patterns' \},\
-    \{ t: 'select', key: 'reading', req: 1, label: READING_Q, options: ['0', '1', '2', '3', '4', '5', '6', '7'] \},\
-    \{ t: 'radio', key: 'phone', req: 1, label: PHONE_Q, options: PHONE_OPTS \},\
-    \{ t: 'radio', key: 'anger', req: 1, label: ANGER_Q, options: ANGER_OPTS \},\
-    \{ t: 'section', label: 'Looking ahead' \},\
-    \{ t: 'area', key: 'avoid', req: 1, rows: 2, label: 'What is one thing you have been avoiding, or afraid to do?' \},\
-    \{ t: 'area', key: 'quit', req: 1, rows: 2, label: 'What is most likely to make you stop before Day 21?' \}\
-  ],\
-  followup: [\
-    \{ t: 'section', label: 'Who you are now' \},\
-    \{ t: 'triple', keys: ['become1', 'become2', 'become3'], req: 1,\
-      label: 'Who are you now? Finish this sentence three different ways: I have become someone who\'85', stem: 'I have become someone who\'85' \},\
-    \{ t: 'section', label: 'Where you stand today' \},\
-    \{ t: 'ratings', req: 1, label: 'Rate each from 1 to 10 for who you are now. Don\\'t try to remember your first scores.' \},\
-    \{ t: 'section', label: 'Everyday patterns' \},\
-    \{ t: 'select', key: 'reading', req: 1, label: READING_Q, options: ['0', '1', '2', '3', '4', '5', '6', '7'] \},\
-    \{ t: 'radio', key: 'phone', req: 1, label: PHONE_Q, options: PHONE_OPTS \},\
-    \{ t: 'radio', key: 'anger', req: 1, label: ANGER_Q, options: ANGER_OPTS \},\
-    \{ t: 'section', label: 'Looking back' \},\
-    \{ t: 'radio', key: 'didit', req: 1, label: 'The thing you had been avoiding, or afraid to do: did you do it?', options: ['Yes', 'I started', 'Not yet'] \},\
-    \{ t: 'text', key: 'diditnote', req: 0, label: 'What happened?' \},\
-    \{ t: 'area', key: 'inway', req: 1, rows: 2, label: 'What got in your way during the challenge, and what is still there?' \},\
-    \{ t: 'select', key: 'mattered', req: 1, label: 'Which challenge mattered most to you?', options: DAYS \},\
-    \{ t: 'area', key: 'why', req: 0, rows: 2, label: 'Why?' \},\
-    \{ t: 'text', key: 'word', req: 0, label: 'What was your Stoic word for the year?' \},\
-    \{ t: 'text', key: 'misogi', req: 0, label: 'What will your Misogi be?' \}\
-  ]\
-\};\
-\
-let currentEmail = '';\
-let record = \{\};\
-let storageOk = true;\
-\
-function $(id) \{ return document.getElementById(id); \}\
-function esc(s) \{\
-  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');\
-\}\
-function showScreen(id) \{\
-  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));\
-  $(id).classList.add('active');\
-  window.scrollTo(0, 0);\
-\}\
-\
-/* ---------- storage ---------- */\
-function storageKey(email) \{ return CONFIG.storagePrefix + encodeURIComponent(email); \}\
-function loadRecord(email) \{\
-  try \{\
-    const raw = localStorage.getItem(storageKey(email));\
-    return raw ? (JSON.parse(raw) || \{\}) : \{\};\
-  \} catch (e) \{ return \{\}; \}\
-\}\
-function saveRecord() \{\
-  try \{ localStorage.setItem(storageKey(currentEmail), JSON.stringify(record)); storageOk = true; \}\
-  catch (e) \{ storageOk = false; \}\
-\}\
-\
-/* ---------- gating ---------- */\
-function openAt() \{\
-  // Date the follow-up opens for the current record, or null if unknown.\
-  if (!record.intakeAt) return null;\
-  const d = new Date(record.intakeAt);\
-  if (isNaN(d.getTime())) return null;\
-  const o = new Date(d.getFullYear(), d.getMonth(), d.getDate() + CONFIG.waitDays, 0, 0, 0);\
-  return o.getTime() < CONFIG.earliestOpen.getTime() ? CONFIG.earliestOpen : o;\
-\}\
-function followUpOpen() \{\
-  const t = new URLSearchParams(location.search).get('test');\
-  if (t === 'after') return true;\
-  if (t === 'before') return false;\
-  const o = openAt();\
-  if (!o) return true; // intake with no recorded date (e.g. an older saved copy): don't lock anyone out\
-  return Date.now() >= o.getTime();\
-\}\
-\
-/* ---------- sheet logging ---------- */\
-function logToSheet(phase, answers) \{\
-  if (!CONFIG.sheetUrl || CONFIG.sheetUrl.indexOf('PASTE_') === 0) return;\
-  const payload = Object.assign(\{ timestamp: new Date().toISOString(), email: currentEmail, phase: phase \}, answers);\
-  try \{\
-    fetch(CONFIG.sheetUrl, \{\
-      method: 'POST',\
-      mode: 'no-cors',\
-      headers: \{ 'Content-Type': 'text/plain' \},\
-      body: JSON.stringify(payload)\
-    \}).catch(function () \{\});\
-  \} catch (e) \{\}\
-\}\
-\
-/* ---------- entry ---------- */\
-function handleEmail() \{\
-  const raw = $('email-input').value.trim();\
-  const err = $('email-error');\
-  if (!raw || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(raw)) \{ err.style.display = 'block'; return; \}\
-  err.style.display = 'none';\
-  currentEmail = raw.toLowerCase();\
-  record = loadRecord(currentEmail);\
-\
-  if (record.intake && record.followup) return showReveal();\
-\
-  if (record.intake) \{\
-    if (record.followup) return showAfterDone();\
-    return followUpOpen() ? showScreen('screen-after-welcome') : showSaved(false);\
-  \}\
-  if (record.followup) return showAfterDone();\
-  // No intake on this device: treat as new, unless the test override asks for the follow-up side.\
-  if (new URLSearchParams(location.search).get('test') === 'after') return showNoIntake();\
-  return showForm('intake');\
-\}\
-\
-function showNoIntake() \{\
-  const hasFollowup = !!record.followup;\
-  $('nointake-divider').style.display = hasFollowup ? 'none' : '';\
-  $('nointake-alt').style.display = hasFollowup ? 'none' : '';\
-  $('nointake-continue').style.display = hasFollowup ? 'none' : '';\
-  $('restore-msg').style.display = 'none';\
-  showScreen('screen-after-nointake');\
-\}\
-\
-/* ---------- form rendering ---------- */\
-function renderForm(phase) \{\
-  const p = phase === 'intake' ? 'i' : 'f';\
-  const isIntake = phase === 'intake';\
-  let h = '<div class="week-badge">' + (isIntake ? 'Before \'b7 Day 0' : 'After \'b7 Day 21') + '</div>';\
-  if (isIntake) \{\
-    h += '<h1>Who you want to become</h1><p class="subtitle">Take a few minutes and answer honestly. There are no wrong answers. It should take under five minutes.</p>';\
-  \} else \{\
-    h += '<h1>Who you are now</h1><p class="subtitle">Answer as honestly as you did at the start. ' +\
-      (record.intake ? 'Your intake answers stay hidden until you finish, then you\\'ll see them side by side.' : 'It should take under five minutes.') + '</p>';\
-  \}\
-\
-  FORM[phase].forEach(function (f, idx) \{\
-    if (f.t === 'section') \{\
-      h += (idx ? '<hr class="divider">' : '') + '<div class="section-label">' + esc(f.label) + '</div>';\
-      return;\
-    \}\
-    const key = f.key || f.t;\
-    h += '<div class="question-block" data-key="' + esc(key) + '"><div class="question-text">' + esc(f.label) +\
-      (f.req ? '' : ' <span class="opt-tag">(optional)</span>') + '</div>';\
-\
-    if (f.t === 'area') \{\
-      h += '<textarea id="' + p + '_' + f.key + '" rows="' + (f.rows || 3) + '" placeholder="' + esc(f.ph || '') + '"></textarea>';\
-    \} else if (f.t === 'text') \{\
-      h += '<input type="text" id="' + p + '_' + f.key + '">';\
-    \} else if (f.t === 'select') \{\
-      h += '<select class="full-select" id="' + p + '_' + f.key + '"><option value="">Choose\'85</option>' +\
-        f.options.map(function (o) \{ return '<option value="' + esc(o) + '">' + esc(o) + '</option>'; \}).join('') + '</select>';\
-    \} else if (f.t === 'radio') \{\
-      h += '<div class="radio-group">' + f.options.map(function (o) \{\
-        return '<label class="radio-opt"><input type="radio" name="' + p + '_' + f.key + '" value="' + esc(o) + '"><span>' + esc(o) + '</span></label>';\
-      \}).join('') + '</div>';\
-    \} else if (f.t === 'triple') \{\
-      h += '<div class="completion-rows">' + f.keys.map(function (k) \{\
-        return '<div class="completion-row"><span class="completion-prefix">' + esc(f.stem) + '</span><input type="text" id="' + p + '_' + k + '" placeholder="' + (f.keys[0] === k ? '\'85' : '\'85') + '" aria-label="' + esc(f.stem) + '"></div>';\
-      \}).join('') + '</div>';\
-    \} else if (f.t === 'ratings') \{\
-      h += '<div class="rating-group">' + RATING_TEXT.map(function (t, i) \{\
-        let opts = '<option value="">\'96</option>';\
-        for (let n = 1; n <= 10; n++) opts += '<option value="' + n + '">' + n + '</option>';\
-        return '<div class="rating-row"><div class="rating-label">' + esc(t) + '</div><select class="rating-select" id="' + p + '_r' + (i + 1) + '">' + opts + '</select></div>';\
-      \}).join('') + '</div>';\
-    \}\
-    h += '</div>';\
-  \});\
-\
-  h += '<div class="error-msg" id="form-error"></div>';\
-  h += '<button class="btn" onclick="submitForm(\\'' + phase + '\\')">' + (isIntake ? 'Save my answers \uc0\u8594 ' : 'Reveal my side-by-side \u8594 ') + '</button>';\
-  if (isIntake) h += '<p class="fine-print" style="margin-top:1.25rem;">Already did the intake on another device, or have a saved copy? <a href="#" onclick="showNoIntake();return false;">Restore it here</a>.</p>';\
-  $('screen-form').innerHTML = h;\
-\}\
-\
-function showForm(phase) \{\
-  renderForm(phase);\
-  showScreen('screen-form');\
-\}\
-\
-function collectForm(phase) \{\
-  const p = phase === 'intake' ? 'i' : 'f';\
-  const answers = \{\};\
-  const bad = [];\
-  FORM[phase].forEach(function (f) \{\
-    if (f.t === 'section') return;\
-    if (f.t === 'triple') \{\
-      f.keys.forEach(function (k) \{\
-        const el = $(p + '_' + k);\
-        answers[k] = el.value.trim();\
-        if (f.req && !answers[k]) bad.push(el);\
-      \});\
-      return;\
-    \}\
-    if (f.t === 'ratings') \{\
-      for (let i = 1; i <= 6; i++) \{\
-        const el = $(p + '_r' + i);\
-        answers['r' + i] = el.value;\
-        if (f.req && !el.value) bad.push(el);\
-      \}\
-      return;\
-    \}\
-    if (f.t === 'radio') \{\
-      const c = document.querySelector('input[name="' + p + '_' + f.key + '"]:checked');\
-      answers[f.key] = c ? c.value : '';\
-      if (f.req && !answers[f.key]) bad.push(document.querySelector('.question-block[data-key="' + f.key + '"]'));\
-      return;\
-    \}\
-    const el = $(p + '_' + f.key);\
-    answers[f.key] = el.value.trim();\
-    if (f.req && !answers[f.key]) bad.push(el);\
-  \});\
-  return \{ answers: answers, bad: bad \};\
-\}\
-\
-function submitForm(phase) \{\
-  const res = collectForm(phase);\
-  const err = $('form-error');\
-  if (res.bad.length) \{\
-    res.bad.forEach(function (el) \{\
-      el.classList.add(el.classList.contains('question-block') ? 'bad-group' : 'bad');\
-    \});\
-    err.textContent = res.bad.length === 1\
-      ? 'One answer is still missing. It\\'s highlighted above.'\
-      : res.bad.length + ' answers are still missing. They\\'re highlighted above.';\
-    err.style.display = 'block';\
-    res.bad[0].scrollIntoView(\{ behavior: 'smooth', block: 'center' \});\
-    return;\
-  \}\
-  err.style.display = 'none';\
-\
-  if (phase === 'intake') \{\
-    record.intake = res.answers;\
-    record.intakeAt = new Date().toISOString();\
-    saveRecord();\
-    logToSheet('intake', res.answers);\
-    showSaved(true);\
-  \} else \{\
-    record.followup = res.answers;\
-    saveRecord();\
-    logToSheet('followup', res.answers);\
-    if (record.intake) showReveal(); else showAfterDone();\
-  \}\
-\}\
-\
-['input', 'change'].forEach(function (ev) \{\
-  document.addEventListener(ev, function (e) \{\
-    if (!e.target || !e.target.classList) return;\
-    e.target.classList.remove('bad');\
-    const b = e.target.closest ? e.target.closest('.question-block') : null;\
-    if (b) b.classList.remove('bad-group');\
-  \});\
-\});\
-\
-/* ---------- saved / done screens ---------- */\
-function showSaved(justSaved) \{\
-  const o = openAt();\
-  $('open-date').textContent = o ? o.toLocaleDateString('en-US', \{ weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' \}) : 'Day 21';\
-  $('saved-title').textContent = justSaved ? 'Your beginning is saved.' : 'Welcome back. Your intake is saved.';\
-  fillSaveBlock('save-saved');\
-  showScreen('screen-saved');\
-\}\
-\
-function showAfterDone() \{\
-  fillSaveBlock('save-done');\
-  showScreen('screen-after-done');\
-\}\
-\
-/* ---------- save a copy / restore ---------- */\
-function buildCopyText() \{\
-  const L = [];\
-  L.push('DAILY STOIC \'b7 NEW YEAR, NEW YOU CHALLENGE 2027');\
-  L.push('My reflection answers');\
-  L.push('Saved ' + new Date().toLocaleDateString('en-US', \{ month: 'long', day: 'numeric', year: 'numeric' \}));\
-  L.push('');\
-  [['intake', 'BEFORE THE CHALLENGE'], ['followup', 'DAY 21']].forEach(function (pair) \{\
-    const ph = pair[0], a = record[ph];\
-    if (!a) return;\
-    L.push('=== ' + pair[1] + ' ===');\
-    L.push('');\
-    FORM[ph].forEach(function (f) \{\
-      if (f.t === 'section') \{ L.push(f.label.toUpperCase()); return; \}\
-      if (f.t === 'triple') \{\
-        L.push(f.stem);\
-        f.keys.forEach(function (k, i) \{ L.push('  ' + (i + 1) + '. ' + (a[k] || '')); \});\
-        L.push('');\
-        return;\
-      \}\
-      if (f.t === 'ratings') \{\
-        RATING_TEXT.forEach(function (t, i) \{ L.push('  ' + t + ' ' + (a['r' + (i + 1)] || '\'96') + '/10'); \});\
-        L.push('');\
-        return;\
-      \}\
-      L.push(f.label);\
-      L.push('  ' + (a[f.key] || '(no answer)'));\
-      L.push('');\
-    \});\
-  \});\
-  L.push('--- To restore these answers later, paste this whole file into the restore box ---');\
-  L.push('---BEGIN NYNY DATA---');\
-  L.push(JSON.stringify(\{ tag: CONFIG.dataTag, intakeAt: record.intakeAt || null, intake: record.intake || null, followup: record.followup || null \}));\
-  L.push('---END NYNY DATA---');\
-  return L.join('\\n');\
-\}\
-\
-function downloadText(filename, text) \{\
-  try \{\
-    const blob = new Blob([text], \{ type: 'text/plain' \});\
-    const url = URL.createObjectURL(blob);\
-    const a = document.createElement('a');\
-    a.href = url; a.download = filename;\
-    document.body.appendChild(a); a.click();\
-    setTimeout(function () \{ URL.revokeObjectURL(url); a.remove(); \}, 500);\
-  \} catch (e) \{\}\
-\}\
-\
-function fillSaveBlock(id) \{\
-  const box = $(id);\
-  box.innerHTML = '';\
-  const text = buildCopyText();\
-  const p = document.createElement('p');\
-  p.textContent = storageOk\
-    ? 'Save a copy of your answers. They\\'re stored in this browser only, and some browsers (Safari especially) clear stored data after a few weeks without a visit. If yours does, you can paste this copy back in to see your side-by-side.'\
-    : 'Your browser wouldn\\'t let us store your answers here, so this copy is the only way to see your side-by-side later. Please save it.';\
-  const ta = document.createElement('textarea');\
-  ta.readOnly = true; ta.value = text; ta.rows = 6;\
-  const row = document.createElement('div');\
-  row.className = 'btn-row';\
-  const dl = document.createElement('button');\
-  dl.className = 'btn'; dl.textContent = 'Download a copy';\
-  dl.onclick = function () \{ downloadText('new-year-new-you-reflection.txt', buildCopyText()); \};\
-  const sel = document.createElement('button');\
-  sel.className = 'btn btn-ghost'; sel.textContent = 'Select all text';\
-  sel.onclick = function () \{ ta.focus(); ta.select(); \};\
-  row.appendChild(dl); row.appendChild(sel);\
-  box.appendChild(p); box.appendChild(ta); box.appendChild(row);\
-\}\
-\
-function parseRestore(text) \{\
-  const m = String(text).match(/---BEGIN NYNY DATA---\\s*([\\s\\S]*?)\\s*---END NYNY DATA---/);\
-  if (!m) return null;\
-  try \{\
-    const d = JSON.parse(m[1]);\
-    return d && d.tag === CONFIG.dataTag ? d : null;\
-  \} catch (e) \{ return null; \}\
-\}\
-\
-function restoreFromBox() \{\
-  const msg = $('restore-msg');\
-  const d = parseRestore($('restore-text').value);\
-  if (!d || !d.intake || typeof d.intake !== 'object' || !d.intake.become1) \{\
-    msg.textContent = 'That doesn\\'t look like a saved copy of an intake from this reflection. Paste the whole file, including the lines that start with ---BEGIN.';\
-    msg.style.display = 'block';\
-    return;\
-  \}\
-  msg.style.display = 'none';\
-  record.intake = d.intake;\
-  record.intakeAt = d.intakeAt || record.intakeAt || null;\
-  if (d.followup && typeof d.followup === 'object' && !record.followup) record.followup = d.followup;\
-  saveRecord();\
-  if (record.intake && record.followup) return showReveal();\
-  if (followUpOpen()) showScreen('screen-after-welcome'); else showSaved(false);\
-\}\
-\
-document.addEventListener('DOMContentLoaded', function () \{\
-  $('email-input').addEventListener('keydown', function (e) \{ if (e.key === 'Enter') handleEmail(); \});\
-  $('restore-file').addEventListener('change', function (e) \{\
-    const file = e.target.files && e.target.files[0];\
-    if (!file) return;\
-    const reader = new FileReader();\
-    reader.onload = function () \{ $('restore-text').value = String(reader.result || ''); restoreFromBox(); \};\
-    reader.readAsText(file);\
-  \});\
-\});\
-\
-/* ---------- reveal ---------- */\
-function el(tag, cls, text) \{\
-  const e = document.createElement(tag);\
-  if (cls) e.className = cls;\
-  if (text !== undefined) e.textContent = text;\
-  return e;\
-\}\
-function section(label, title) \{\
-  const s = el('div', 'compare-section');\
-  s.appendChild(el('div', 'section-label', label));\
-  s.appendChild(el('div', 'compare-section-title', title));\
-  return s;\
-\}\
-function pair(question, beforeText, afterText) \{\
-  const wrap = el('div', 'compare-pair');\
-  wrap.appendChild(el('div', 'compare-question', question));\
-  const cols = el('div', 'compare-cols');\
-  [['Before', beforeText, 'before'], ['Day 21', afterText, 'after']].forEach(function (c) \{\
-    const col = el('div', 'compare-col');\
-    col.appendChild(el('div', 'compare-col-label ' + c[2], c[0]));\
-    col.appendChild(el('div', 'compare-col-text', c[1]));\
-    cols.appendChild(col);\
-  \});\
-  wrap.appendChild(cols);\
-  return wrap;\
-\}\
-function oneCard(label, text) \{\
-  const c = el('div', 'card-one');\
-  c.appendChild(el('div', 'compare-col-label after', label));\
-  c.appendChild(el('div', 'compare-col-text', text));\
-  return c;\
-\}\
-function numbered(a) \{ return '1. ' + a.become1 + '\\n2. ' + a.become2 + '\\n3. ' + a.become3; \}\
-\
-function showReveal() \{\
-  const a = record.intake, b = record.followup;\
-  const body = $('rev-body');\
-  body.innerHTML = '';\
-\
-  // Identity\
-  let s = section('Identity', 'Who you wanted to become. Who you are now.');\
-  s.appendChild(pair('I wanted to become / I have become someone who\'85', numbered(a), numbered(b)));\
-  body.appendChild(s);\
-\
-  // Ratings\
-  s = section('Ratings', 'Your scores, then and now.');\
-  let up = 0, same = 0, down = 0;\
-  const box = el('div', 'rating-box');\
-  for (let i = 1; i <= 6; i++) \{\
-    const before = parseInt(a['r' + i], 10) || 0;\
-    const after = parseInt(b['r' + i], 10) || 0;\
-    const delta = after - before;\
-    if (delta > 0) up++; else if (delta < 0) down++; else same++;\
-    const row = el('div', 'rcr');\
-    row.appendChild(el('div', 'rcr-label', RATING_SHORT[i - 1]));\
-    row.appendChild(el('span', 'pill before', String(before)));\
-    row.appendChild(el('span', 'arrow', '\uc0\u8594 '));\
-    row.appendChild(el('span', 'pill after', String(after)));\
-    row.appendChild(el('span', delta > 0 ? 'delta-positive' : delta < 0 ? 'delta-negative' : 'delta-neutral',\
-      delta > 0 ? '+' + delta : delta === 0 ? '=' : String(delta)));\
-    box.appendChild(row);\
-  \}\
-  s.appendChild(el('div', 'summary-line', 'Up on ' + up + ', unchanged on ' + same + ', down on ' + down + ' of 6.'));\
-  s.appendChild(box);\
-  body.appendChild(s);\
-\
-  // Everyday patterns\
-  s = section('Everyday patterns', 'What you actually do.');\
-  const box2 = el('div', 'rating-box');\
-  [\
-    ['Days reading in the past week', a.reading + ' of 7', b.reading + ' of 7'],\
-    ['First phone check after waking', a.phone, b.phone],\
-    ['First response to anger or worry', a.anger, b.anger]\
-  ].forEach(function (r) \{\
-    const row = el('div', 'rcr');\
-    row.appendChild(el('div', 'rcr-label', r[0]));\
-    row.appendChild(el('span', 'pill before', r[1]));\
-    row.appendChild(el('span', 'arrow', '\uc0\u8594 '));\
-    row.appendChild(el('span', 'pill after', r[2]));\
-    box2.appendChild(row);\
-  \});\
-  s.appendChild(box2);\
-  body.appendChild(s);\
-\
-  // Looking back\
-  s = section('Looking back', 'What you feared, and what happened.');\
-  s.appendChild(pair('The thing you were avoiding, and whether you did it',\
-    a.avoid, b.didit + (b.diditnote ? ': ' + b.diditnote : '')));\
-  s.appendChild(pair('What you thought would make you stop, and what got in your way', a.quit, b.inway));\
-  s.appendChild(oneCard('The challenge that mattered most', b.mattered + (b.why ? '\\n\\n' + b.why : '')));\
-  if (b.word) s.appendChild(oneCard('Your Stoic word for the year', b.word));\
-  if (b.misogi) s.appendChild(oneCard('Your Misogi', b.misogi));\
-  body.appendChild(s);\
-\
-  fillSaveBlock('save-reveal');\
-  showScreen('screen-reveal');\
-\}\
-</script>\
-</body>\
-</html>}
+  :root {
+    --ink: #1a1a18;
+    --ink-mid: #4a4a46;
+    --ink-light: #8a8a84;
+    --parchment: #f7f4ee;
+    --parchment-dark: #ede9e0;
+    --rule: #d4cfc4;
+    --gold: #b8892a;
+    --gold-light: #f5e9cc;
+    --red: #c0392b;
+    --serif: 'Georgia', 'Times New Roman', serif;
+    --sans: system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background: var(--parchment);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  .app { max-width: 680px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+
+  .wordmark {
+    font-family: var(--serif);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 2.5rem;
+  }
+
+  .screen { display: none; }
+  .screen.active { display: block; }
+
+  h1 {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: normal;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+
+  .subtitle {
+    font-size: 15px;
+    color: var(--ink-mid);
+    margin-bottom: 2rem;
+    max-width: 520px;
+  }
+
+  .fine-print {
+    font-size: 12.5px;
+    color: var(--ink-light);
+    line-height: 1.6;
+    margin-top: 1.5rem;
+    max-width: 520px;
+  }
+
+  .divider { border: none; border-top: 1px solid var(--rule); margin: 2rem 0; }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+  }
+
+  .week-badge {
+    display: inline-block;
+    background: var(--gold-light);
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 2px;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+  }
+
+  .question-block { margin-bottom: 1.75rem; }
+
+  .question-text {
+    font-family: var(--serif);
+    font-size: 16px;
+    color: var(--ink);
+    margin-bottom: 0.75rem;
+    font-style: italic;
+    display: block;
+  }
+
+  .opt-tag {
+    font-family: var(--sans);
+    font-style: normal;
+    font-size: 12px;
+    color: var(--ink-light);
+  }
+
+  .note { font-size: 13.5px; color: var(--ink-mid); margin-bottom: 1rem; }
+
+  textarea, input[type="text"], input[type="email"], .full-select {
+    width: 100%;
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    font-family: var(--sans);
+    font-size: 15px;
+    color: var(--ink);
+    transition: border-color 0.15s;
+  }
+
+  textarea { resize: vertical; min-height: 80px; }
+
+  textarea:focus, input:focus, select:focus { outline: none; border-color: var(--gold); }
+
+  .bad { border-color: var(--red) !important; }
+  .bad-group .question-text { color: var(--red); }
+  .bad-group .radio-group { outline: 1px solid var(--red); outline-offset: 4px; border-radius: 4px; }
+
+  .rating-group { display: flex; flex-direction: column; gap: 0.75rem; }
+
+  .rating-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+  }
+
+  .rating-label { flex: 1; font-size: 14px; line-height: 1.4; }
+
+  .rating-select {
+    appearance: none;
+    -webkit-appearance: none;
+    background: var(--parchment);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 0.4rem 0.6rem;
+    font-size: 14px;
+    color: var(--ink);
+    font-family: var(--sans);
+    cursor: pointer;
+    min-width: 56px;
+    text-align: center;
+  }
+
+  .radio-group { display: flex; flex-direction: column; gap: 0.5rem; }
+
+  .radio-opt {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 0.7rem 1rem;
+    font-size: 14.5px;
+    cursor: pointer;
+  }
+
+  .radio-opt:hover { border-color: var(--gold); }
+  .radio-opt input { accent-color: var(--gold); width: 16px; height: 16px; flex: none; }
+
+  .completion-rows { display: flex; flex-direction: column; gap: 0.75rem; }
+  .completion-row { display: flex; align-items: center; gap: 0.5rem; }
+  .completion-prefix {
+    font-family: var(--serif);
+    font-size: 14px;
+    color: var(--ink-mid);
+    white-space: nowrap;
+    font-style: italic;
+  }
+  .completion-row input[type="text"] { flex: 1; min-width: 0; padding: 0.55rem 0.75rem; font-size: 14px; }
+
+  .btn {
+    display: inline-block;
+    background: var(--ink);
+    color: white;
+    font-family: var(--sans);
+    font-size: 15px;
+    padding: 0.875rem 2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .btn:hover { background: #333330; }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink-mid);
+    border: 1px solid var(--rule);
+    padding: 0.65rem 1.25rem;
+    font-size: 14px;
+  }
+  .btn-ghost:hover { background: var(--parchment-dark); }
+
+  .btn-row { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem; }
+
+  .error-msg { color: var(--red); font-size: 13.5px; margin: 0 0 1rem; display: none; }
+
+  .success-check {
+    width: 48px; height: 48px;
+    background: #e8f5e9;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.25rem;
+    font-size: 22px;
+  }
+
+  .save-block {
+    margin-top: 2rem;
+    padding: 1.25rem;
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+  }
+  .save-block p { font-size: 14px; color: var(--ink-mid); margin-bottom: 0.75rem; }
+  .save-block textarea { font-size: 12.5px; min-height: 120px; font-family: ui-monospace, Menlo, monospace; }
+
+  /* REVEAL */
+  .reveal-intro {
+    background: var(--ink);
+    color: white;
+    padding: 2rem;
+    border-radius: 6px;
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+  .reveal-intro p { font-family: var(--serif); font-size: 18px; font-style: italic; line-height: 1.6; }
+
+  .compare-section { margin-bottom: 2.5rem; }
+  .compare-section-title {
+    font-family: var(--serif);
+    font-size: 19px;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .compare-pair { margin-bottom: 1.5rem; }
+  .compare-question { font-size: 13px; color: var(--ink-light); margin-bottom: 0.6rem; font-style: italic; }
+  .compare-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .compare-col { background: white; padding: 1rem; min-width: 0; }
+  .compare-col-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; font-weight: 600; }
+  .compare-col-label.before { color: var(--ink-light); }
+  .compare-col-label.after { color: var(--gold); }
+  .compare-col-text { font-size: 14px; line-height: 1.6; white-space: pre-line; overflow-wrap: anywhere; }
+
+  .card-one {
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  .card-one .compare-col-text { margin-top: 0.25rem; }
+
+  .rating-box { background: white; border: 1px solid var(--rule); border-radius: 4px; padding: 0.5rem 1rem; }
+  .rcr {
+    display: flex; align-items: center; gap: 0.75rem;
+    padding: 0.625rem 0;
+    border-bottom: 1px solid var(--parchment-dark);
+    flex-wrap: wrap;
+  }
+  .rcr:last-child { border-bottom: none; }
+  .rcr-label { flex: 1 1 180px; font-size: 14px; }
+  .pill {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 32px; height: 32px; padding: 0 0.6rem;
+    border-radius: 16px; font-size: 13px; font-weight: 600; text-align: center;
+  }
+  .pill.before { background: var(--parchment-dark); color: var(--ink-mid); }
+  .pill.after { background: var(--gold-light); color: var(--gold); }
+  .arrow { font-size: 14px; color: var(--ink-light); }
+  .delta-positive { color: #2e7d32; font-size: 12px; font-weight: 600; min-width: 24px; }
+  .delta-negative { color: var(--red); font-size: 12px; font-weight: 600; min-width: 24px; }
+  .delta-neutral { color: var(--ink-light); font-size: 12px; min-width: 24px; }
+  .summary-line { font-size: 14px; color: var(--ink-mid); margin: -0.5rem 0 1rem; }
+
+  @media (max-width: 500px) {
+    .compare-cols { grid-template-columns: 1fr; }
+    .completion-prefix { display: none; }
+    h1 { font-size: 22px; }
+    .app { padding: 1.5rem 1rem 3rem; }
+  }
+
+  @media print {
+    body { background: white; }
+    .btn, .btn-row, .save-block { display: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="wordmark">Daily Stoic · New Year, New You Challenge</div>
+
+  <!-- EMAIL -->
+  <div class="screen active" id="screen-email">
+    <h1>Your New Year, New You reflection</h1>
+    <p class="subtitle">Two short check-ins, 21 days apart, each under five minutes. Enter your email to begin, or to pick up where you left off.</p>
+    <div class="question-block">
+      <label class="question-text" for="email-input">Email address</label>
+      <input type="email" id="email-input" placeholder="you@example.com" autocomplete="email">
+      <div class="error-msg" id="email-error" style="margin-top:0.5rem;">Please enter a valid email address.</div>
+    </div>
+    <button class="btn" onclick="handleEmail()">Continue →</button>
+    <p class="fine-print">Your answers are saved in this browser so you can compare them on Day 21, so please use the same browser and device both times. Daily Stoic also receives a copy of your responses, including your email, to understand how the challenge is working and how to improve it.</p>
+  </div>
+
+  <!-- FORM (intake or follow-up, rendered by script) -->
+  <div class="screen" id="screen-form"></div>
+
+  <!-- SAVED (after intake, or returning before the follow-up opens) -->
+  <div class="screen" id="screen-saved">
+    <div class="success-check">✓</div>
+    <h1 id="saved-title">Your beginning is saved.</h1>
+    <p class="subtitle">The follow-up opens on <strong id="open-date">Day 21</strong>. Come back to this same page then and enter the same email. You'll answer the same questions fresh, and then see both sets of answers side by side.</p>
+    <div class="save-block" id="save-saved"></div>
+  </div>
+
+  <!-- FOLLOW-UP WELCOME (open, intake found) -->
+  <div class="screen" id="screen-after-welcome">
+    <div class="week-badge">After · Day 21</div>
+    <h1>Welcome back.</h1>
+    <p class="subtitle">Your intake answers are saved. Answer the follow-up first, without looking back. Then we'll show the two side by side.</p>
+    <button class="btn" onclick="showForm('followup')">Begin the follow-up →</button>
+  </div>
+
+  <!-- FOLLOW-UP, NO INTAKE FOUND -->
+  <div class="screen" id="screen-after-nointake">
+    <div class="week-badge">Restore</div>
+    <h1>Restore your saved answers</h1>
+    <p class="subtitle">If you already did the intake on another phone or computer, open this page there with the same email. If you saved a copy of your answers, you can restore it below.</p>
+    <div class="question-block">
+      <div class="question-text">Paste your saved copy here, or choose the file</div>
+      <textarea id="restore-text" rows="4" placeholder="Paste the whole saved copy, including the lines that start with ---BEGIN"></textarea>
+      <div class="error-msg" id="restore-msg" style="margin-top:0.5rem;"></div>
+      <div class="btn-row">
+        <button class="btn" onclick="restoreFromBox()">Restore my answers →</button>
+        <label class="btn btn-ghost" style="cursor:pointer;">Choose a file<input type="file" id="restore-file" accept=".txt,text/plain" style="display:none;"></label>
+      </div>
+    </div>
+    <hr class="divider" id="nointake-divider">
+    <p class="subtitle" id="nointake-alt">Finished the intake more than 21 days ago but have no saved copy? You can still answer the follow-up. We'll receive your answers, but there won't be a side-by-side.</p>
+    <button class="btn btn-ghost" id="nointake-continue" onclick="showForm('followup')">Answer the follow-up anyway</button>
+  </div>
+
+  <!-- FOLLOW-UP DONE, NO COMPARISON -->
+  <div class="screen" id="screen-after-done">
+    <div class="success-check">✓</div>
+    <h1>Thank you. Your follow-up is saved.</h1>
+    <p class="subtitle">We couldn't find your intake answers in this browser, so there's no side-by-side to show. If you completed the intake on another device, or saved a copy, you can still restore it.</p>
+    <button class="btn btn-ghost" onclick="showScreen('screen-after-nointake')">Restore a saved copy</button>
+    <div class="save-block" id="save-done"></div>
+  </div>
+
+  <!-- REVEAL -->
+  <div class="screen" id="screen-reveal">
+    <div class="reveal-intro"><p>The twenty-one days end here.<br>Your practice doesn't.</p></div>
+    <div id="rev-body"></div>
+    <div class="btn-row"><button class="btn" onclick="window.print()">Print this reflection</button></div>
+    <div class="save-block" id="save-reveal"></div>
+  </div>
+</div>
+
+<script>
+const CONFIG = {
+  // Paste the Web app URL from your NEW Apps Script deployment here:
+  sheetUrl: 'PASTE_YOUR_WEB_APP_URL_HERE',
+  // The follow-up opens waitDays after the intake, but never before earliestOpen.
+  // So everyone who does the intake through Dec 31 gets Jan 21, 2027; later intakes get +21 days.
+  // (midnight, viewer's local time)
+  waitDays: 21,
+  earliestOpen: new Date(2027, 0, 21, 0, 0, 0),
+  storagePrefix: 'nyny27_',
+  dataTag: 'nyny2027'
+};
+
+const RATING_TEXT = [
+  'I choose the harder path on purpose when it matters.',
+  'I let go of grudges, regrets, and worries instead of carrying them.',
+  'I have habits that stick, even after the motivation fades.',
+  'I reach out to the people in my life and give them real attention.',
+  'I keep perspective when things feel threatening or go wrong.',
+  'I have a clear sense of what I am capable of.'
+];
+const RATING_SHORT = [
+  'Choose the harder path',
+  'Let go of what weighs on me',
+  'Habits that stick',
+  'Real attention for people',
+  'Keep perspective',
+  'Know what I am capable of'
+];
+
+const READING_Q = 'In the past 7 days, on how many days did you read something worthwhile for 10 minutes or more?';
+const PHONE_Q = 'How soon after waking do you usually first check your phone?';
+const PHONE_OPTS = ['Before I get out of bed', 'Within 10 minutes', 'Within an hour', 'After an hour or more'];
+const ANGER_Q = 'When something angers or worries you, what do you usually do first?';
+const ANGER_OPTS = ['React right away', 'Stew on it', 'Distract myself', 'Pause and decide how to respond'];
+
+const DAYS = [
+  'Write Down Everything You\'re Angry About. Burn The List',
+  'Visit A Cemetery',
+  'Call Someone You\'ve Lost Touch With',
+  'Pick A Stoic Word To Live By This Year',
+  'Create A Morning Reading Routine',
+  'Conduct A Strengths & Weakness Audit',
+  'Reduce The Number Of Choices You Make In A Day',
+  'Replace One Junk Food In Your Information Diet',
+  'Give Your Phone A Home',
+  'Notice 10 Details About A Familiar Object',
+  'Post Your Values Somewhere You Can See Them',
+  'Develop A Protocol For Something You Handle Poorly',
+  'Put Today\'s Fears In Historical Perspective',
+  'Do One Thing You\'re Afraid Of',
+  'Eliminate One Recurring Expense',
+  'Pick One Ambitious Work To Read This Year',
+  'Do Something So Generous It Hurts',
+  'Set Up A Recurring Donation',
+  'Free Yourself From Comparison And Competition',
+  'Inventory The Problems You No Longer Have',
+  'Commit To A Year-Defining Experience'
+].map((t, i) => 'Day ' + (i + 1) + ': ' + t);
+
+const FORM = {
+  intake: [
+    { t: 'section', label: 'Who you want to become' },
+    { t: 'triple', keys: ['become1', 'become2', 'become3'], req: 1,
+      label: 'Who do you want to be by Day 21? Not what you want to do, but who you want to be. Finish this sentence three different ways: I want to become someone who…', stem: 'I want to become someone who…' },
+    { t: 'section', label: 'Where you stand today' },
+    { t: 'ratings', req: 1, label: 'Rate each from 1 (not at all true of me) to 10 (completely true of me).' },
+    { t: 'section', label: 'Everyday patterns' },
+    { t: 'select', key: 'reading', req: 1, label: READING_Q, options: ['0', '1', '2', '3', '4', '5', '6', '7'] },
+    { t: 'radio', key: 'phone', req: 1, label: PHONE_Q, options: PHONE_OPTS },
+    { t: 'radio', key: 'anger', req: 1, label: ANGER_Q, options: ANGER_OPTS },
+    { t: 'section', label: 'Looking ahead' },
+    { t: 'area', key: 'avoid', req: 1, rows: 2, label: 'What is one thing you have been avoiding, or afraid to do?' },
+    { t: 'area', key: 'quit', req: 1, rows: 2, label: 'What is most likely to make you stop before Day 21?' }
+  ],
+  followup: [
+    { t: 'section', label: 'Who you are now' },
+    { t: 'triple', keys: ['become1', 'become2', 'become3'], req: 1,
+      label: 'Who are you now? Finish this sentence three different ways: I have become someone who…', stem: 'I have become someone who…' },
+    { t: 'section', label: 'Where you stand today' },
+    { t: 'ratings', req: 1, label: 'Rate each from 1 to 10 for who you are now. Don\'t try to remember your first scores.' },
+    { t: 'section', label: 'Everyday patterns' },
+    { t: 'select', key: 'reading', req: 1, label: READING_Q, options: ['0', '1', '2', '3', '4', '5', '6', '7'] },
+    { t: 'radio', key: 'phone', req: 1, label: PHONE_Q, options: PHONE_OPTS },
+    { t: 'radio', key: 'anger', req: 1, label: ANGER_Q, options: ANGER_OPTS },
+    { t: 'section', label: 'Looking back' },
+    { t: 'radio', key: 'didit', req: 1, label: 'The thing you had been avoiding, or afraid to do: did you do it?', options: ['Yes', 'I started', 'Not yet'] },
+    { t: 'text', key: 'diditnote', req: 0, label: 'What happened?' },
+    { t: 'area', key: 'inway', req: 1, rows: 2, label: 'What got in your way during the challenge, and what is still there?' },
+    { t: 'select', key: 'mattered', req: 1, label: 'Which challenge mattered most to you?', options: DAYS },
+    { t: 'area', key: 'why', req: 0, rows: 2, label: 'Why?' },
+    { t: 'text', key: 'word', req: 0, label: 'What was your Stoic word for the year?' },
+    { t: 'text', key: 'misogi', req: 0, label: 'What will your Misogi be?' }
+  ]
+};
+
+let currentEmail = '';
+let record = {};
+let storageOk = true;
+
+function $(id) { return document.getElementById(id); }
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  $(id).classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+/* ---------- storage ---------- */
+function storageKey(email) { return CONFIG.storagePrefix + encodeURIComponent(email); }
+function loadRecord(email) {
+  try {
+    const raw = localStorage.getItem(storageKey(email));
+    return raw ? (JSON.parse(raw) || {}) : {};
+  } catch (e) { return {}; }
+}
+function saveRecord() {
+  try { localStorage.setItem(storageKey(currentEmail), JSON.stringify(record)); storageOk = true; }
+  catch (e) { storageOk = false; }
+}
+
+/* ---------- gating ---------- */
+function openAt() {
+  // Date the follow-up opens for the current record, or null if unknown.
+  if (!record.intakeAt) return null;
+  const d = new Date(record.intakeAt);
+  if (isNaN(d.getTime())) return null;
+  const o = new Date(d.getFullYear(), d.getMonth(), d.getDate() + CONFIG.waitDays, 0, 0, 0);
+  return o.getTime() < CONFIG.earliestOpen.getTime() ? CONFIG.earliestOpen : o;
+}
+function followUpOpen() {
+  const t = new URLSearchParams(location.search).get('test');
+  if (t === 'after') return true;
+  if (t === 'before') return false;
+  const o = openAt();
+  if (!o) return true; // intake with no recorded date (e.g. an older saved copy): don't lock anyone out
+  return Date.now() >= o.getTime();
+}
+
+/* ---------- sheet logging ---------- */
+function logToSheet(phase, answers) {
+  if (!CONFIG.sheetUrl || CONFIG.sheetUrl.indexOf('PASTE_') === 0) return;
+  const payload = Object.assign({ timestamp: new Date().toISOString(), email: currentEmail, phase: phase }, answers);
+  try {
+    fetch(CONFIG.sheetUrl, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain' },
+      body: JSON.stringify(payload)
+    }).catch(function () {});
+  } catch (e) {}
+}
+
+/* ---------- entry ---------- */
+function handleEmail() {
+  const raw = $('email-input').value.trim();
+  const err = $('email-error');
+  if (!raw || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(raw)) { err.style.display = 'block'; return; }
+  err.style.display = 'none';
+  currentEmail = raw.toLowerCase();
+  record = loadRecord(currentEmail);
+
+  if (record.intake && record.followup) return showReveal();
+
+  if (record.intake) {
+    if (record.followup) return showAfterDone();
+    return followUpOpen() ? showScreen('screen-after-welcome') : showSaved(false);
+  }
+  if (record.followup) return showAfterDone();
+  // No intake on this device: treat as new, unless the test override asks for the follow-up side.
+  if (new URLSearchParams(location.search).get('test') === 'after') return showNoIntake();
+  return showForm('intake');
+}
+
+function showNoIntake() {
+  const hasFollowup = !!record.followup;
+  $('nointake-divider').style.display = hasFollowup ? 'none' : '';
+  $('nointake-alt').style.display = hasFollowup ? 'none' : '';
+  $('nointake-continue').style.display = hasFollowup ? 'none' : '';
+  $('restore-msg').style.display = 'none';
+  showScreen('screen-after-nointake');
+}
+
+/* ---------- form rendering ---------- */
+function renderForm(phase) {
+  const p = phase === 'intake' ? 'i' : 'f';
+  const isIntake = phase === 'intake';
+  let h = '<div class="week-badge">' + (isIntake ? 'Before · Day 0' : 'After · Day 21') + '</div>';
+  if (isIntake) {
+    h += '<h1>Who you want to become</h1><p class="subtitle">Take a few minutes and answer honestly. There are no wrong answers. It should take under five minutes.</p>';
+  } else {
+    h += '<h1>Who you are now</h1><p class="subtitle">Answer as honestly as you did at the start. ' +
+      (record.intake ? 'Your intake answers stay hidden until you finish, then you\'ll see them side by side.' : 'It should take under five minutes.') + '</p>';
+  }
+
+  FORM[phase].forEach(function (f, idx) {
+    if (f.t === 'section') {
+      h += (idx ? '<hr class="divider">' : '') + '<div class="section-label">' + esc(f.label) + '</div>';
+      return;
+    }
+    const key = f.key || f.t;
+    h += '<div class="question-block" data-key="' + esc(key) + '"><div class="question-text">' + esc(f.label) +
+      (f.req ? '' : ' <span class="opt-tag">(optional)</span>') + '</div>';
+
+    if (f.t === 'area') {
+      h += '<textarea id="' + p + '_' + f.key + '" rows="' + (f.rows || 3) + '" placeholder="' + esc(f.ph || '') + '"></textarea>';
+    } else if (f.t === 'text') {
+      h += '<input type="text" id="' + p + '_' + f.key + '">';
+    } else if (f.t === 'select') {
+      h += '<select class="full-select" id="' + p + '_' + f.key + '"><option value="">Choose…</option>' +
+        f.options.map(function (o) { return '<option value="' + esc(o) + '">' + esc(o) + '</option>'; }).join('') + '</select>';
+    } else if (f.t === 'radio') {
+      h += '<div class="radio-group">' + f.options.map(function (o) {
+        return '<label class="radio-opt"><input type="radio" name="' + p + '_' + f.key + '" value="' + esc(o) + '"><span>' + esc(o) + '</span></label>';
+      }).join('') + '</div>';
+    } else if (f.t === 'triple') {
+      h += '<div class="completion-rows">' + f.keys.map(function (k) {
+        return '<div class="completion-row"><span class="completion-prefix">' + esc(f.stem) + '</span><input type="text" id="' + p + '_' + k + '" placeholder="' + (f.keys[0] === k ? '…' : '…') + '" aria-label="' + esc(f.stem) + '"></div>';
+      }).join('') + '</div>';
+    } else if (f.t === 'ratings') {
+      h += '<div class="rating-group">' + RATING_TEXT.map(function (t, i) {
+        let opts = '<option value="">–</option>';
+        for (let n = 1; n <= 10; n++) opts += '<option value="' + n + '">' + n + '</option>';
+        return '<div class="rating-row"><div class="rating-label">' + esc(t) + '</div><select class="rating-select" id="' + p + '_r' + (i + 1) + '">' + opts + '</select></div>';
+      }).join('') + '</div>';
+    }
+    h += '</div>';
+  });
+
+  h += '<div class="error-msg" id="form-error"></div>';
+  h += '<button class="btn" onclick="submitForm(\'' + phase + '\')">' + (isIntake ? 'Save my answers →' : 'Reveal my side-by-side →') + '</button>';
+  if (isIntake) h += '<p class="fine-print" style="margin-top:1.25rem;">Already did the intake on another device, or have a saved copy? <a href="#" onclick="showNoIntake();return false;">Restore it here</a>.</p>';
+  $('screen-form').innerHTML = h;
+}
+
+function showForm(phase) {
+  renderForm(phase);
+  showScreen('screen-form');
+}
+
+function collectForm(phase) {
+  const p = phase === 'intake' ? 'i' : 'f';
+  const answers = {};
+  const bad = [];
+  FORM[phase].forEach(function (f) {
+    if (f.t === 'section') return;
+    if (f.t === 'triple') {
+      f.keys.forEach(function (k) {
+        const el = $(p + '_' + k);
+        answers[k] = el.value.trim();
+        if (f.req && !answers[k]) bad.push(el);
+      });
+      return;
+    }
+    if (f.t === 'ratings') {
+      for (let i = 1; i <= 6; i++) {
+        const el = $(p + '_r' + i);
+        answers['r' + i] = el.value;
+        if (f.req && !el.value) bad.push(el);
+      }
+      return;
+    }
+    if (f.t === 'radio') {
+      const c = document.querySelector('input[name="' + p + '_' + f.key + '"]:checked');
+      answers[f.key] = c ? c.value : '';
+      if (f.req && !answers[f.key]) bad.push(document.querySelector('.question-block[data-key="' + f.key + '"]'));
+      return;
+    }
+    const el = $(p + '_' + f.key);
+    answers[f.key] = el.value.trim();
+    if (f.req && !answers[f.key]) bad.push(el);
+  });
+  return { answers: answers, bad: bad };
+}
+
+function submitForm(phase) {
+  const res = collectForm(phase);
+  const err = $('form-error');
+  if (res.bad.length) {
+    res.bad.forEach(function (el) {
+      el.classList.add(el.classList.contains('question-block') ? 'bad-group' : 'bad');
+    });
+    err.textContent = res.bad.length === 1
+      ? 'One answer is still missing. It\'s highlighted above.'
+      : res.bad.length + ' answers are still missing. They\'re highlighted above.';
+    err.style.display = 'block';
+    res.bad[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+  err.style.display = 'none';
+
+  if (phase === 'intake') {
+    record.intake = res.answers;
+    record.intakeAt = new Date().toISOString();
+    saveRecord();
+    logToSheet('intake', res.answers);
+    showSaved(true);
+  } else {
+    record.followup = res.answers;
+    saveRecord();
+    logToSheet('followup', res.answers);
+    if (record.intake) showReveal(); else showAfterDone();
+  }
+}
+
+['input', 'change'].forEach(function (ev) {
+  document.addEventListener(ev, function (e) {
+    if (!e.target || !e.target.classList) return;
+    e.target.classList.remove('bad');
+    const b = e.target.closest ? e.target.closest('.question-block') : null;
+    if (b) b.classList.remove('bad-group');
+  });
+});
+
+/* ---------- saved / done screens ---------- */
+function showSaved(justSaved) {
+  const o = openAt();
+  $('open-date').textContent = o ? o.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) : 'Day 21';
+  $('saved-title').textContent = justSaved ? 'Your beginning is saved.' : 'Welcome back. Your intake is saved.';
+  fillSaveBlock('save-saved');
+  showScreen('screen-saved');
+}
+
+function showAfterDone() {
+  fillSaveBlock('save-done');
+  showScreen('screen-after-done');
+}
+
+/* ---------- save a copy / restore ---------- */
+function buildCopyText() {
+  const L = [];
+  L.push('DAILY STOIC · NEW YEAR, NEW YOU CHALLENGE 2027');
+  L.push('My reflection answers');
+  L.push('Saved ' + new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }));
+  L.push('');
+  [['intake', 'BEFORE THE CHALLENGE'], ['followup', 'DAY 21']].forEach(function (pair) {
+    const ph = pair[0], a = record[ph];
+    if (!a) return;
+    L.push('=== ' + pair[1] + ' ===');
+    L.push('');
+    FORM[ph].forEach(function (f) {
+      if (f.t === 'section') { L.push(f.label.toUpperCase()); return; }
+      if (f.t === 'triple') {
+        L.push(f.stem);
+        f.keys.forEach(function (k, i) { L.push('  ' + (i + 1) + '. ' + (a[k] || '')); });
+        L.push('');
+        return;
+      }
+      if (f.t === 'ratings') {
+        RATING_TEXT.forEach(function (t, i) { L.push('  ' + t + ' ' + (a['r' + (i + 1)] || '–') + '/10'); });
+        L.push('');
+        return;
+      }
+      L.push(f.label);
+      L.push('  ' + (a[f.key] || '(no answer)'));
+      L.push('');
+    });
+  });
+  L.push('--- To restore these answers later, paste this whole file into the restore box ---');
+  L.push('---BEGIN NYNY DATA---');
+  L.push(JSON.stringify({ tag: CONFIG.dataTag, intakeAt: record.intakeAt || null, intake: record.intake || null, followup: record.followup || null }));
+  L.push('---END NYNY DATA---');
+  return L.join('\n');
+}
+
+function downloadText(filename, text) {
+  try {
+    const blob = new Blob([text], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 500);
+  } catch (e) {}
+}
+
+function fillSaveBlock(id) {
+  const box = $(id);
+  box.innerHTML = '';
+  const text = buildCopyText();
+  const p = document.createElement('p');
+  p.textContent = storageOk
+    ? 'Save a copy of your answers. They\'re stored in this browser only, and some browsers (Safari especially) clear stored data after a few weeks without a visit. If yours does, you can paste this copy back in to see your side-by-side.'
+    : 'Your browser wouldn\'t let us store your answers here, so this copy is the only way to see your side-by-side later. Please save it.';
+  const ta = document.createElement('textarea');
+  ta.readOnly = true; ta.value = text; ta.rows = 6;
+  const row = document.createElement('div');
+  row.className = 'btn-row';
+  const dl = document.createElement('button');
+  dl.className = 'btn'; dl.textContent = 'Download a copy';
+  dl.onclick = function () { downloadText('new-year-new-you-reflection.txt', buildCopyText()); };
+  const sel = document.createElement('button');
+  sel.className = 'btn btn-ghost'; sel.textContent = 'Select all text';
+  sel.onclick = function () { ta.focus(); ta.select(); };
+  row.appendChild(dl); row.appendChild(sel);
+  box.appendChild(p); box.appendChild(ta); box.appendChild(row);
+}
+
+function parseRestore(text) {
+  const m = String(text).match(/---BEGIN NYNY DATA---\s*([\s\S]*?)\s*---END NYNY DATA---/);
+  if (!m) return null;
+  try {
+    const d = JSON.parse(m[1]);
+    return d && d.tag === CONFIG.dataTag ? d : null;
+  } catch (e) { return null; }
+}
+
+function restoreFromBox() {
+  const msg = $('restore-msg');
+  const d = parseRestore($('restore-text').value);
+  if (!d || !d.intake || typeof d.intake !== 'object' || !d.intake.become1) {
+    msg.textContent = 'That doesn\'t look like a saved copy of an intake from this reflection. Paste the whole file, including the lines that start with ---BEGIN.';
+    msg.style.display = 'block';
+    return;
+  }
+  msg.style.display = 'none';
+  record.intake = d.intake;
+  record.intakeAt = d.intakeAt || record.intakeAt || null;
+  if (d.followup && typeof d.followup === 'object' && !record.followup) record.followup = d.followup;
+  saveRecord();
+  if (record.intake && record.followup) return showReveal();
+  if (followUpOpen()) showScreen('screen-after-welcome'); else showSaved(false);
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  $('email-input').addEventListener('keydown', function (e) { if (e.key === 'Enter') handleEmail(); });
+  $('restore-file').addEventListener('change', function (e) {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function () { $('restore-text').value = String(reader.result || ''); restoreFromBox(); };
+    reader.readAsText(file);
+  });
+});
+
+/* ---------- reveal ---------- */
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+function section(label, title) {
+  const s = el('div', 'compare-section');
+  s.appendChild(el('div', 'section-label', label));
+  s.appendChild(el('div', 'compare-section-title', title));
+  return s;
+}
+function pair(question, beforeText, afterText) {
+  const wrap = el('div', 'compare-pair');
+  wrap.appendChild(el('div', 'compare-question', question));
+  const cols = el('div', 'compare-cols');
+  [['Before', beforeText, 'before'], ['Day 21', afterText, 'after']].forEach(function (c) {
+    const col = el('div', 'compare-col');
+    col.appendChild(el('div', 'compare-col-label ' + c[2], c[0]));
+    col.appendChild(el('div', 'compare-col-text', c[1]));
+    cols.appendChild(col);
+  });
+  wrap.appendChild(cols);
+  return wrap;
+}
+function oneCard(label, text) {
+  const c = el('div', 'card-one');
+  c.appendChild(el('div', 'compare-col-label after', label));
+  c.appendChild(el('div', 'compare-col-text', text));
+  return c;
+}
+function numbered(a) { return '1. ' + a.become1 + '\n2. ' + a.become2 + '\n3. ' + a.become3; }
+
+function showReveal() {
+  const a = record.intake, b = record.followup;
+  const body = $('rev-body');
+  body.innerHTML = '';
+
+  // Identity
+  let s = section('Identity', 'Who you wanted to become. Who you are now.');
+  s.appendChild(pair('I wanted to become / I have become someone who…', numbered(a), numbered(b)));
+  body.appendChild(s);
+
+  // Ratings
+  s = section('Ratings', 'Your scores, then and now.');
+  let up = 0, same = 0, down = 0;
+  const box = el('div', 'rating-box');
+  for (let i = 1; i <= 6; i++) {
+    const before = parseInt(a['r' + i], 10) || 0;
+    const after = parseInt(b['r' + i], 10) || 0;
+    const delta = after - before;
+    if (delta > 0) up++; else if (delta < 0) down++; else same++;
+    const row = el('div', 'rcr');
+    row.appendChild(el('div', 'rcr-label', RATING_SHORT[i - 1]));
+    row.appendChild(el('span', 'pill before', String(before)));
+    row.appendChild(el('span', 'arrow', '→'));
+    row.appendChild(el('span', 'pill after', String(after)));
+    row.appendChild(el('span', delta > 0 ? 'delta-positive' : delta < 0 ? 'delta-negative' : 'delta-neutral',
+      delta > 0 ? '+' + delta : delta === 0 ? '=' : String(delta)));
+    box.appendChild(row);
+  }
+  s.appendChild(el('div', 'summary-line', 'Up on ' + up + ', unchanged on ' + same + ', down on ' + down + ' of 6.'));
+  s.appendChild(box);
+  body.appendChild(s);
+
+  // Everyday patterns
+  s = section('Everyday patterns', 'What you actually do.');
+  const box2 = el('div', 'rating-box');
+  [
+    ['Days reading in the past week', a.reading + ' of 7', b.reading + ' of 7'],
+    ['First phone check after waking', a.phone, b.phone],
+    ['First response to anger or worry', a.anger, b.anger]
+  ].forEach(function (r) {
+    const row = el('div', 'rcr');
+    row.appendChild(el('div', 'rcr-label', r[0]));
+    row.appendChild(el('span', 'pill before', r[1]));
+    row.appendChild(el('span', 'arrow', '→'));
+    row.appendChild(el('span', 'pill after', r[2]));
+    box2.appendChild(row);
+  });
+  s.appendChild(box2);
+  body.appendChild(s);
+
+  // Looking back
+  s = section('Looking back', 'What you feared, and what happened.');
+  s.appendChild(pair('The thing you were avoiding, and whether you did it',
+    a.avoid, b.didit + (b.diditnote ? ': ' + b.diditnote : '')));
+  s.appendChild(pair('What you thought would make you stop, and what got in your way', a.quit, b.inway));
+  s.appendChild(oneCard('The challenge that mattered most', b.mattered + (b.why ? '\n\n' + b.why : '')));
+  if (b.word) s.appendChild(oneCard('Your Stoic word for the year', b.word));
+  if (b.misogi) s.appendChild(oneCard('Your Misogi', b.misogi));
+  body.appendChild(s);
+
+  fillSaveBlock('save-reveal');
+  showScreen('screen-reveal');
+}
+</script>
+</body>
+</html>
