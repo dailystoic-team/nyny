@@ -321,7 +321,7 @@
   <!-- EMAIL -->
   <div class="screen active" id="screen-email">
     <h1>Your New Year, New You reflection</h1>
-    <p class="subtitle">Two short check-ins, 21 days apart, each under five minutes. Enter your email to begin, or to pick up where you left off.</p>
+    <p class="subtitle">We created this reflection tool to track your growth during the New Year, New You Challenge. One check-in before you begin, and one check-in after completed. Enter your email to begin, or to revisit the questions after the challenge.</p>
     <div class="question-block">
       <label class="question-text" for="email-input">Email address</label>
       <input type="email" id="email-input" placeholder="you@example.com" autocomplete="email">
@@ -406,7 +406,8 @@ const RATING_TEXT = [
   'I have habits that stick, even after the motivation fades.',
   'I reach out to the people in my life and give them real attention.',
   'I keep perspective when things feel threatening or go wrong.',
-  'I have a clear sense of what I am capable of.'
+  'I have a clear sense of what I am capable of.',
+  'I make a positive impact on the people and places around me.'
 ];
 const RATING_SHORT = [
   'Choose the harder path',
@@ -414,7 +415,8 @@ const RATING_SHORT = [
   'Habits that stick',
   'Real attention for people',
   'Keep perspective',
-  'Know what I am capable of'
+  'Know what I am capable of',
+  'Positive impact on people and places'
 ];
 
 const READING_Q = 'In the past 7 days, on how many days did you read something worthwhile for 10 minutes or more?';
@@ -644,7 +646,7 @@ function collectForm(phase) {
       return;
     }
     if (f.t === 'ratings') {
-      for (let i = 1; i <= 6; i++) {
+      for (let i = 1; i <= RATING_TEXT.length; i++) {
         const el = $(p + '_r' + i);
         answers['r' + i] = el.value;
         if (f.req && !el.value) bad.push(el);
@@ -872,7 +874,7 @@ function showReveal() {
   s = section('Ratings', 'Your scores, then and now.');
   let up = 0, same = 0, down = 0;
   const box = el('div', 'rating-box');
-  for (let i = 1; i <= 6; i++) {
+  for (let i = 1; i <= RATING_TEXT.length; i++) {
     const before = parseInt(a['r' + i], 10) || 0;
     const after = parseInt(b['r' + i], 10) || 0;
     const delta = after - before;
@@ -886,7 +888,7 @@ function showReveal() {
       delta > 0 ? '+' + delta : delta === 0 ? '=' : String(delta)));
     box.appendChild(row);
   }
-  s.appendChild(el('div', 'summary-line', 'Up on ' + up + ', unchanged on ' + same + ', down on ' + down + ' of 6.'));
+  s.appendChild(el('div', 'summary-line', 'Up on ' + up + ', unchanged on ' + same + ', down on ' + down + ' of ' + RATING_TEXT.length + '.'));
   s.appendChild(box);
   body.appendChild(s);
 
